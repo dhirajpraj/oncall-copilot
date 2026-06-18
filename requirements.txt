@@ -1,0 +1,10 @@
+anthropic>=0.69.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+mcp>=1.0.0           # runs the runbooks MCP server + client (Python 3.10+)
+
+# For AWS Bedrock instead of a direct Anthropic key, install the bedrock extra
+# (adds boto3):  pip install 'anthropic[bedrock]'
+
+# Optional — only needed if you run the Slack entry point (slack_app.py):
+# slack_bolt>=1.18.0
